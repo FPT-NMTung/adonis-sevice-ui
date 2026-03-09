@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import '@mantine/core/styles.css';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-primary-25: var(--color-primary-25);
+    --color-primary-50: var(--color-primary-50);
+    --color-primary-100: var(--color-primary-100);
+    --color-primary-200: var(--color-primary-200);
+    --color-primary-300: var(--color-primary-300);
+    --color-primary-400: var(--color-primary-400);
+    --color-primary-500: var(--color-primary-500);
+    --color-primary-600: var(--color-primary-600);
+    --color-primary-700: var(--color-primary-700);
+    --color-primary-800: var(--color-primary-800);
+    --color-primary-900: var(--color-primary-900);
+    --color-primary-1000: var(--color-primary-1000);
+    --color-primary-1100: var(--color-primary-1100);
+    --color-primary-1200: var(--color-primary-1200);
+    --color-primary-1300: var(--color-primary-1300);
+    --color-primary-1400: var(--color-primary-1400);
+    --color-dark-mode-bg-1: var(--color-dark-mode-bg-1);
+    --color-dark-mode-bg-2: var(--color-dark-mode-bg-2);
+    --color-dark-mode-border: var(--color-dark-mode-border);
+    --color-light-mode-bg-1: var(--color-white);
+    --color-light-mode-bg-2: var(--color-gray-100);
+    --color-light-mode-border: var(--color-gray-200);
+}
+
+:root {
+    /* Emerald palette */
+    --color-primary-25: #f0fdf8;
+    --color-primary-50: #ecfdf5;
+    --color-primary-100: #d1fae5;
+    --color-primary-200: #a7f3d0;
+    --color-primary-300: #6ee7b7;
+    --color-primary-400: #34d399;
+    --color-primary-500: #10b981;
+    --color-primary-600: #059669;
+    --color-primary-700: #047857;
+    --color-primary-800: #065f46;
+    --color-primary-900: #064e3b;
+    --color-primary-1000: #054035;
+    --color-primary-1100: #03312a;
+    --color-primary-1200: #022520;
+    --color-primary-1300: #011a16;
+    --color-primary-1400: #010f0d;
+    /* Dark mode colors */
+    --color-dark-mode-bg-1: #1a1a1a;
+    --color-dark-mode-bg-2: #212121;
+    --color-dark-mode-border: #333333;
+}
